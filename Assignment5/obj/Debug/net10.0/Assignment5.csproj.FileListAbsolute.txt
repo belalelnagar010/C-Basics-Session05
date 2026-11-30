@@ -1,0 +1,14 @@
+D:\route backend\session 5\Assignment5\bin\Debug\net10.0\Assignment5.exe
+D:\route backend\session 5\Assignment5\bin\Debug\net10.0\Assignment5.deps.json
+D:\route backend\session 5\Assignment5\bin\Debug\net10.0\Assignment5.runtimeconfig.json
+D:\route backend\session 5\Assignment5\bin\Debug\net10.0\Assignment5.dll
+D:\route backend\session 5\Assignment5\bin\Debug\net10.0\Assignment5.pdb
+D:\route backend\session 5\Assignment5\obj\Debug\net10.0\Assignment5.GeneratedMSBuildEditorConfig.editorconfig
+D:\route backend\session 5\Assignment5\obj\Debug\net10.0\Assignment5.AssemblyInfoInputs.cache
+D:\route backend\session 5\Assignment5\obj\Debug\net10.0\Assignment5.AssemblyInfo.cs
+D:\route backend\session 5\Assignment5\obj\Debug\net10.0\Assignment5.csproj.CoreCompileInputs.cache
+D:\route backend\session 5\Assignment5\obj\Debug\net10.0\Assignment5.dll
+D:\route backend\session 5\Assignment5\obj\Debug\net10.0\refint\Assignment5.dll
+D:\route backend\session 5\Assignment5\obj\Debug\net10.0\Assignment5.pdb
+D:\route backend\session 5\Assignment5\obj\Debug\net10.0\Assignment5.genruntimeconfig.cache
+D:\route backend\session 5\Assignment5\obj\Debug\net10.0\ref\Assignment5.dll
